@@ -1,0 +1,23 @@
+{
+    "1001": {
+        "pin": "1111",
+        "name": "Alice Smith",
+        "type": "Savings",
+        "balance": 5000.0,
+        "transactions": []
+    },
+    "1002": {
+        "pin": "2222",
+        "name": "Bob Johnson",
+        "type": "Current",
+        "balance": 10000.0,
+        "transactions": []
+    },
+    "1003": {
+        "pin": "3333",
+        "name": "Charlie Davis",
+        "type": "Savings",
+        "balance": 2500.0,
+        "transactions": []
+    }
+}
